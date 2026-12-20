@@ -38,7 +38,7 @@ while temp>0:
         print("The given number {} is not a palindrome".format(num))
 ```
 ## Output
-![Uploading image.png…]()
+<img width="560" height="186" alt="image" src="https://github.com/user-attachments/assets/fa16b18f-d250-4748-aef6-936247f222ff" />
 
 ## Result
 Thus, the program has been successfully executed .
